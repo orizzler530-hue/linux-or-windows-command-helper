@@ -1,5 +1,5 @@
 note = "this is just a helper, it wont display every single command. (and dont run rm -rf /) or any rm unless you know what your doing."
-print(note)
+print(note + "\n")
 cmd = input("Would you like to run the program? (y/n): ")
 if cmd == "y":
     def run_program():
